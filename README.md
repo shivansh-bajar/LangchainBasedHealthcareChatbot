@@ -133,5 +133,5 @@ Frontend runs at: <http://localhost:3000>
 
 ## 👨‍💻 Author
 
-Built by \[Your Name\] ✨\
+Built by \[Shivansh Bajar\] ✨\
 For educational and portfolio purposes.
